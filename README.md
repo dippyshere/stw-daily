@@ -26,7 +26,7 @@ ___
 •
 <a href="#authcode">Getting an Auth Code</a>
 •
-<a href="#supprot">Support</a>
+<a href="#support">Support</a>
 •
 <a href="#credit">Credits</a>
 •
@@ -1067,7 +1067,7 @@ bot.
 
 ![STW Dailies Discord Invite](https://discordapp.com/api/guilds/757765475823517851/widget.png?style=banner2 "Discord Server Banner")
 
-## Support <a id="supprot"></a>
+## Support <a id="support"></a>
 
 If you require help, just want to chat, or would prefer to use the bot in a different server to your own, you
 can [join the STW Daily discord](https://discord.gg/Mt7SgUu). Feel free to reach out directly to us via the server.

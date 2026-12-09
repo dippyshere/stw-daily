@@ -512,7 +512,7 @@ async def auto_research_claim(client, auth_entry, profile, temp_entry):
         logger.info(f"Response: {json_response}")
 
         if json_response.status != 200:
-            logger.info(f"User: {snowflake} recieved status code of {json_response.status}")
+            logger.info(f"User: {snowflake} received status code of {json_response.status}")
             # Return when status is less than what we want
             return
 

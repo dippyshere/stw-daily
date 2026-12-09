@@ -103,7 +103,7 @@ from discord.ext import tasks
 import stwutil as stw
 import stwwatch as watch
 
-# Compatability layer for future versions of python 3.11+
+# Compatibility layer for future versions of python 3.11+
 try:
     import tomllib as toml
 

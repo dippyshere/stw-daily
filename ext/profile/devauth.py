@@ -164,7 +164,7 @@ async def pre_authentication_time(user_document, client, currently_selected_prof
 async def attempt_to_exchange_session(temp_auth, user_document, client, ctx, interaction=None, message=None,
                                       desired_lang=None):
     """
-    This function attemps to exchange the auth to an ios token
+    This function attempts to exchange the auth to an ios token
 
     Args:
         temp_auth: The temp auth

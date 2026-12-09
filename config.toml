@@ -542,7 +542,7 @@ quest_refresh = "FortRerollDailyQuest"
 
 # different profile ids under some endpoints
 [profileid]
-common_core = "common_core" # common info accross modes
+common_core = "common_core" # common info across modes
 common_public = "common_public" # public user data
 stw = "campaign" # save the world
 br = "athena" # battle royale

@@ -93,7 +93,7 @@ async def load_item_data() -> Tuple[
         burbank: FreeTypeFont = ImageFont.truetype(io.BytesIO(await f.read()), 90)
     async with aiofiles.open('ext/DataTables/QuestRewards.json') as f:
         quest_rewards: dict = orjson.loads(await f.read())
-    # walk through every json file in ext/battlebreakers/Game/WorldExplorers/Content/, try to get name at [0]["Properties"]["DisplayName"]["SourceString"], if it doesnt fail, add it to wex_name_data dict with the name as the key and the file path (from ext and exclusing .json) as the value
+    # walk through every json file in ext/battlebreakers/Game/WorldExplorers/Content/, try to get name at [0]["Properties"]["DisplayName"]["SourceString"], if it doesnt fail, add it to wex_name_data dict with the name as the key and the file path (from ext and excluding .json) as the value
     for file in wex_files_list:
         try:
             async with aiofiles.open(file, 'r') as f:

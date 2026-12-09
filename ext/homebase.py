@@ -217,7 +217,7 @@ class Homebase(ext.Cog):
             await stw.slash_edit_original(ctx, auth_info[0], final_embeds)
             return
 
-        # wih all checks passed, we may now attempt to change name
+        # with all checks passed, we may now attempt to change name
         request = await stw.profile_request(self.client, "set_homebase", auth_info[1], profile_id="common_public",
                                             data=orjson.dumps({"homebaseName": f"{name}"}))
         request_json_response = orjson.loads(await request.read())
